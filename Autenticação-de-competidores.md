@@ -10,6 +10,8 @@ Esta senha poderá ser alterada pelo aplicativo.
 
 2. Usuário existente SEM senha
 
-Este usuário possuía cadastro na North mas nunca acessou o sistema para gerar uma senha. Uma senha será gerada para ele e ao usá-la ela será associada ao seu usuário.Usuário ativo (com senha)
+Este usuário possuía cadastro na North mas nunca acessou o sistema para gerar uma senha. Uma senha será gerada para ele e ao usá-la ela será associada ao seu usuário.
+
+3. Usuário ativo (com senha)
 
 Este usuário já registrou uma senha no sistema e deverá utilizá-la.
